@@ -5,7 +5,7 @@ We chose Node for our server because of its event-driven, and non-blocking I/O m
 
 Node runs on JavaScript. That means we can use the same language on the server and client, and even share some code between them such as form validation or encryption/decryption methods (which we did).  
 
-In addition, we chose Node because of the rapid growth of packages that are conveniently hosted on GitHub. Looking at the graph below, NPM packages are surpassed all other package managers:  
+In addition, we chose Node because of the rapid growth of packages that are conveniently hosted on GitHub. Looking at the graph below, NPM has surpassed all other package managers:  
 
 ![Module Count](https://github.com/derrickhnguyen/CECS-478-Project/blob/master/images/module-counts.png)  
 _Image courtesy of [Module Count](http://www.modulecounts.com/)_
