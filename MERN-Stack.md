@@ -21,10 +21,13 @@ _"React Native lets you build mobile apps using only JavaScript. It uses the sam
 React Native makes it easy to create components that can be re-used throughout the entire application and even in other applications. Implementing React with [Redux](http://redux.js.org/) makes it even easier to handle variable states to be consistent and error safe.  
 
 ![React and Redux](https://github.com/derrickhnguyen/CECS-478-Project/blob/master/images/react-redux.PNG)  
-_figure 1_
+_Figure 1_
 
 To fully explain how React works with Redux, take a look at the image above.  
 
 Redux is a container that stores data that the client needs to render all of its components. However, the client can't change the state of any data unless an action is called. Actions can be called upon through any user interaction within the client application such as a button press or an input change. It doesn't matter. Redux allows states of data to be predictable based on its Action. It allows for safe control of any data's state. Redux is **simple, but effective.**  
 
 ### Mongo
+MongoDB is a non-relational database management that allows flexibility, scalability, and performance.  
+
+We decide to use Mongo compared to the traditional relational database, like MySQL, because there was no need to make any relationships, cardinality, or any other definitions inside relational databases. We just needed a simple database that held data. That's it, and Mongo did just that.
