@@ -7,3 +7,5 @@ Node runs on JavaScript. That means we can use the same language on the server a
 
 In addition, we chose Node because of the rapid growth of packages that are conveniently hosted on GitHub. Looking at the graph below, NPM packages are surpassed all other package managers:  
 
+![Module Count](https://github.com/derrickhnguyen/CECS-478-Project/blob/master/images/module-counts.png)  
+_Image courtesy of [Module Count](http://www.modulecounts.com/)_
