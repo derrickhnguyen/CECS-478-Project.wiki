@@ -18,4 +18,6 @@ Using Express allows a level of abstraction that makes it simple for us to imple
 ### React Native
 _"React Native lets you build mobile apps using only JavaScript. It uses the same design as React, letting you compose a rich mobile UI from declarative components."_
 
-React Native makes it easy to create components that can be re-used throughout the entire application and even in other applications. Implementing React with [Redux](http://redux.js.org/) makes it even easier to handle variable states to be consistent and error safe.
+React Native makes it easy to create components that can be re-used throughout the entire application and even in other applications. Implementing React with [Redux](http://redux.js.org/) makes it even easier to handle variable states to be consistent and error safe.  
+
+![React and Redux](https://github.com/derrickhnguyen/CECS-478-Project/blob/master/images/react-redux.PNG)
