@@ -7,6 +7,7 @@ We chose to go with a Linux-based server because: <br />
 4. We're familiar with Linux CLI.  
 
 Our server is SSL certified through [Let's Encrypt](https://letsencrypt.org/), a free, automated, and open certificate authority. Here's our proof:  
+  
 ![SSL Certified](https://github.com/derrickhnguyen/CECS-478-Project/blob/master/images/ssl-certified.PNG "SSL Certified!") 
  
 ![SSL Lab Report: A](https://github.com/derrickhnguyen/CECS-478-Project/blob/master/images/ssl-lab-report.PNG "SSL Lab Report: A")
