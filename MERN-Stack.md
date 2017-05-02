@@ -25,4 +25,4 @@ _figure 1_
 
 To fully explain how React works with Redux, take a look at the image above.  
 
-Redux is a container that stores all the data that the client needs to render all of its components. However, the client can't change the state of any data unless an action is called. Actions can be called upon through any _actions_ that a user takes within the client application. These _actions_ can be a button press or an input change. It doesn't matter. what does matter is that the client itself can not manipulate any data unless it goes through an action.
+Redux is a container that stores data that the client needs to render all of its components. However, the client can't change the state of any data unless an action is called. Actions can be called upon through any user interaction within the client application such as a button press or an input change. It doesn't matter. Redux allows states of data to be predictable based on its Action. It allows for safe control of any data's state. Redux is **simple, but effective.**
