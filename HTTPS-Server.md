@@ -1,0 +1,1 @@
+Our decision to choose **Digital Ocean** for our server was an easy choice because we value something that they gave - simplicity. 
