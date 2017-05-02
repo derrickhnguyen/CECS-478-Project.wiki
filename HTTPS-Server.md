@@ -1,4 +1,4 @@
-Our decision to choose [DigitalOcean](https://www.digitalocean.com/) for our server was an easy choice because we value something that it gave - **simplicity**. 
+Our decision to choose [DigitalOcean](https://www.digitalocean.com/) for our server was easy because we value something that it gave - **simplicity**. 
 
 We chose to go with a Linux-based server because: <br />
 &nbsp;&nbsp;&nbsp;&nbsp;1. Instructions from our professor told us to do so. <br />
