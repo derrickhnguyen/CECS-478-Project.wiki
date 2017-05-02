@@ -1,1 +1,1 @@
- We decided to implement our application with the MEAN stack, w
+ We decided to implement our application with the **MEAN stack**, which stands for [Mongo](https://www.mongodb.com/), [Express](https://expressjs.com/), [React Native](https://facebook.github.io/react-native/), and [Node](https://nodejs.org/en/).
