@@ -8,4 +8,12 @@ Node runs on JavaScript. That means we can use the same language on the server a
 In addition, we chose Node because of the rapid growth of packages that are conveniently hosted on GitHub. Looking at the graph below, NPM has surpassed all other package managers:  
 
 ![Module Count](https://github.com/derrickhnguyen/CECS-478-Project/blob/master/images/module-counts.png)  
-_Image courtesy of [Module Count](http://www.modulecounts.com/)_
+_Image courtesy of [Module Count](http://www.modulecounts.com/)_  
+
+### Express
+_"Express is a minimal and flexible Node.js web application framework that provides a robust set of features for web and mobile applications."_  
+
+Using Express allows a level of abstraction that makes it simple for us to implement and create our Node server.  
+
+### React Native
+_"React Native lets you build mobile apps using only JavaScript. It uses the same design as React, letting you compose a rich mobile UI from declarative components."_
