@@ -14,15 +14,13 @@ Every user in the application has a private key and a public key. To access any 
 ## Use Case  
 ![Use Case](https://github.com/derrickhnguyen/CECS-478-Project/blob/master/images/user-case.PNG)  
 
-
-## JSON Web Tokens (JWT)  
+## Authentication
+#### JSON Web Tokens (JWT)  
 _"[JSON Web Tokens](https://jwt.io/) are an open, industrcy standard [RFC 7519](https://tools.ietf.org/html/rfc7519) method for representing claims securely between two parties."_  
 
 In our case, the two parties are the user and the server. Whenever a user signs up or signs into our application, a token is generated that will be included in every API call to authenticate the user. The reason why tokens are more beneficial than cookies is because cookies are stuck to a single domain. Tokens are great with distributed systems that have many different domains and servers that users need to communicate with.  
 
----
-
-## Challenge Response Authentication  
+#### Challenge Response Authentication  
 The purpose of **challenge response authentication** is to prevent user passwords from being intercepted by a **man in the middle attack**. Even with SSL, it is always better to take extra precautions.  
 
 ![Challenge Response Authentication](https://github.com/derrickhnguyen/CECS-478-Project/blob/master/images/challenge-response-authentication.PNG)  
