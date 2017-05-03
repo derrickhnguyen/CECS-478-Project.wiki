@@ -1,7 +1,6 @@
 ## Assets and Stakeholders  
 The **assets** that we are protecting are the user messages. The **stakeholders** that we are protecting are our users.
 
-
 ---
 
 ## Adversaries
@@ -12,6 +11,9 @@ Adversaries will attempt to break into our system by implementing a **man in the
 Every user in the application has a private key and a public key. To access any user messages, adversaries must obtain the user's private key which the users will safely store. Attempting to brute force RSA encrypted messages is horrendously difficult, but possible. It is the user's responsibility to safely store their private key so no adversary can get a hold of it. Our application does not protect users from offline attacks, such as **evil maid attack**.  
 
 ---
+## Use Case  
+![Use Case](https://github.com/derrickhnguyen/CECS-478-Project/blob/master/images/user-case.PNG)  
+
 
 ## JSON Web Tokens (JWT)  
 _"[JSON Web Tokens](https://jwt.io/) are an open, industrcy standard [RFC 7519](https://tools.ietf.org/html/rfc7519) method for representing claims securely between two parties."_  
