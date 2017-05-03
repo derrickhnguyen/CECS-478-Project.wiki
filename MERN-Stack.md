@@ -1,4 +1,4 @@
- We decided to implement our application with the **MEAN stack**, which stands for [Mongo](https://www.mongodb.com/), [Express](https://expressjs.com/), [React Native](https://facebook.github.io/react-native/), and [Node](https://nodejs.org/en/).  
+ We decided to implement our application with the **MERN stack**, which stands for [Mongo](https://www.mongodb.com/), [Express](https://expressjs.com/), [React Native](https://facebook.github.io/react-native/), and [Node](https://nodejs.org/en/).  
 
 ### Node
 We chose Node for our server because of its event-driven and non-blocking I/O model that makes it extremely lightweight and efficient. It is very easy to set up a Node server to create any sort of application.  
