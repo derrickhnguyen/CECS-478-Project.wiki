@@ -92,3 +92,7 @@ Response 200:
 ```
 ---
 ### Get All Chat  
+**`GET /allChat`**  
+
+Gets all chats of a user:  
+
