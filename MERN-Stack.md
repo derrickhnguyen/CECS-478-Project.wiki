@@ -21,7 +21,7 @@ _"React Native lets you build mobile apps using only JavaScript. It uses the sam
 React Native makes it easy to create components that can be re-used throughout the entire application and even in other applications. Implementing React with [Redux](http://redux.js.org/) makes it even easier to handle variable states to be consistent and error safe.  
 
 ![React and Redux](https://github.com/derrickhnguyen/CECS-478-Project/blob/master/images/react-redux.PNG)  
-_Image courtesy of [Stephn Grider](https://github.com/StephenGrider)
+_Image courtesy of [Stephn Grider](https://github.com/StephenGrider)_
 
 To fully explain how React works with Redux, take a look at the image above.  
 
