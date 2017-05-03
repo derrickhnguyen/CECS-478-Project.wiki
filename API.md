@@ -12,8 +12,31 @@ Here's a list of API:
 * **GET  /userByEmail**
 * **GET  /userNameById**  
 ---
-### Login User  
-    **POST /requestSlatAndChallenge**
+### Signin User  
+**`POST /requestSaltAndChallenge`** 
+
+Step 1 of login authentication:
+ 
+```
+Response: 200
+{
+  "salt": "$2a$10$55hsziieXVRSXeP0orAhz.",
+  "challenge": "psQnPapm7mC7FvLcaC7AvgVkCmpeGzRU"
+}
+```  
+
+Step 2 of login authentication:  
+
+```
+Response: 200
+{
+  "token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiI1OTA5ZmZlMDI2OGQzZjczYjVlZDJjM2UiLCJpYXQiOjE0OTM4Mjc4ODk2NDh9.xz7yg3qryL_4bVCzu-hGFlPPSSNo50ERcmsvMsYeqtQ",
+  "firstname": "John",
+  "lastname": "Do",
+  "id": "5909ffe0268d3f73b5ed2c3e"
+}
+```
+    
 
 
 
