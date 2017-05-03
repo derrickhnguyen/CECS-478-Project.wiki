@@ -1,7 +1,7 @@
  We decided to implement our application with the **MEAN stack**, which stands for [Mongo](https://www.mongodb.com/), [Express](https://expressjs.com/), [React Native](https://facebook.github.io/react-native/), and [Node](https://nodejs.org/en/).  
 
 ### Node
-We chose Node for our server because of its event-driven, and non-blocking I/O model that makes it extremely lightweight and efficient. It is very easy to set up a Node server to create any sort of applications.  
+We chose Node for our server because of its event-driven and non-blocking I/O model that makes it extremely lightweight and efficient. It is very easy to set up a Node server to create any sort of application.  
 
 Node runs on JavaScript. That means we can use the same language on the server and client, and even share some code between them such as form validation or encryption/decryption methods (which we did).  
 
@@ -25,7 +25,7 @@ _Figure 1_
 
 To fully explain how React works with Redux, take a look at the image above.  
 
-Redux is a container that stores data that the client needs to render all of its components. However, the client can't change the state of any data unless an action is called. Actions can be called upon through any user interaction within the client application such as a button press or an input change. It doesn't matter. Redux allows states of data to be predictable based on its Action. It allows for safe control of any data's state. Redux is **simple, but effective.**  
+Redux is a container that stores data that the client needs to render all of its components. However, the client can't change the state of any data unless an action is called. Actions can be called upon through any user interaction within the client application such as a button press or an input change. Actions can be set to be anything! Redux allows states of data to be predictable based on its Action. It allows for safe control of any data's state. Redux is **simple, but effective.**  
 
 ### Mongo
 MongoDB is a non-relational database management that allows flexibility, scalability, and performance.  
