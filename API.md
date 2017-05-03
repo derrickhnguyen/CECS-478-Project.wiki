@@ -144,3 +144,39 @@ Creates a new chat:
 Response: 201 "New chat created successfully"
 ```
 ---
+### Get User ID by Email
+**`GET /userIdByEmail`**  
+
+Get a user's ID by his/her email:  
+
+```
+Response: 200
+590a170560cb484920e2dcfc
+```
+---
+### Get User Object By Email
+**`GET /userByEmail`**  
+
+Get information about a user by email:  
+
+```
+Response: 200
+{
+  "firstname": "Jane",
+  "lastname": "Do",
+  "id": "590a170560cb484920e2dcfc"
+}
+```
+---
+### Get User Name By ID
+**`GET /userNameById`**  
+
+Get User's name by email:  
+
+```
+Response 200:
+{
+  "firstname": "Jane",
+  "lastname": "Do"
+}
+```
