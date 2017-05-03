@@ -17,3 +17,8 @@ _Image courtesy of [Stephen Grider](https://github.com/StephenGrider)_
 ---
 
 ## Challenge Response Authentication  
+The purpose of **challenge response authentication** is to prevent user passwords from being intercepted by a **man in the middle attack**. Even with SSL, it is always better to take extra precautions.  
+
+![Challenge Response Authentication](https://github.com/derrickhnguyen/CECS-478-Project/blob/master/images/challenge-response-authentication.PNG)  
+
+Initially, when a user signs up for our application, their password will be salted and hashed with [bcrypt](https://www.npmjs.com/package/bcryptjs). It will then be saved in the database along with the salt. Whenever a user signs in, their password that they inputted will stay in the client application and the server responds with the user's salt and a challenge (random piece of string). The client application will use the salt and hash it with the password that the user inputted. Then, a tag will be created with the hashed password and challenge and be sent back to the server. If the client tag is identical to the tag that the server generated, then the user is authenticated.
