@@ -12,3 +12,4 @@ In our case, the two parties are the user and the server. Whenever a user signs 
 Here is how the authentication process works:  
 
 ![Authentication Process](https://github.com/derrickhnguyen/CECS-478-Project/blob/master/images/authentication-process.PNG)  
+_Image courtesy of [Stephen Grider](https://github.com/StephenGrider)_  
