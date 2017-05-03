@@ -90,3 +90,5 @@ Response 200:
   }
 ]
 ```
+---
+### Get All Chat  
