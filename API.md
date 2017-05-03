@@ -97,6 +97,7 @@ Response 200:
 Gets all chats of a user:  
 
 ```
+Response: 200
 [ 
   { 
     _id: 590a05dadb6a6642db38f590,
@@ -124,5 +125,22 @@ Gets all chats of a user:
     ] 
   } 
 ]
+```
+---
+### Add Message  
+**`PUT /chat`**  
+
+Adds a message to a chat:  
+
+```
+Response: 201 "New message successfully saved to chat."
+```
+---
+### Create A New Chat  
+**`POST /chat`**  
+
+Creates a new chat:
+```
+Response: 201 "New chat created successfully"
 ```
 ---
