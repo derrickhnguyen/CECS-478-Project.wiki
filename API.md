@@ -25,6 +25,7 @@ Response: 200
 }
 ```  
 
+**POST /validateTag**
 Step 2 of login authentication:  
 
 ```
