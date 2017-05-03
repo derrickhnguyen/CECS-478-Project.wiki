@@ -1,6 +1,15 @@
+## Assets and Stakeholders  
+The **assets** that we are protecting are the user messages. The **stakeholders** that we are protecting are our users.
+
+
+---
+
 ## Adversaries
 ### Man In The Middle Attack 
 Adversaries will attempt to break into our system by implementing a **man in the middle** attack. However, these adversaries at most will intercept encrypted data that will be difficult to decrypt because of our [Let's Encrypt](https://letsencrypt.org/) SSL certificate. To take extra precautions, we ensure that only encrypted message data will go through the SSL pipeline. Message plain text will never be present.  
+
+### Evil Maid Attack
+Every user in the application has a private key and a public key. To access any user messages, adversaries must obtain the user's private key which the users will safely store. Attempting to brute force RSA encrypted messages is horrendously difficult, but possible. It is the user's responsibility to safely store their private key so no adversary can get a hold of it. Our application does not protect users from offline attacks, such as **evil maid attack**.  
 
 ---
 
