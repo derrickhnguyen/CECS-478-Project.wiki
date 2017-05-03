@@ -20,11 +20,6 @@ _"[JSON Web Tokens](https://jwt.io/) are an open, industrcy standard [RFC 7519](
 
 In our case, the two parties are the user and the server. Whenever a user signs up or signs into our application, a token is generated that will be included in every API call to authenticate the user. The reason why tokens are more beneficial than cookies is because cookies are stuck to a single domain. Tokens are great with distributed systems that have many different domains and servers that users need to communicate with.  
 
-Here is how the authentication process works:  
-
-![Authentication Process](https://github.com/derrickhnguyen/CECS-478-Project/blob/master/images/authentication-process.PNG)  
-_Image courtesy of [Stephen Grider](https://github.com/StephenGrider)_  
-
 ---
 
 ## Challenge Response Authentication  
