@@ -96,3 +96,33 @@ Response 200:
 
 Gets all chats of a user:  
 
+```
+[ 
+  { 
+    _id: 590a05dadb6a6642db38f590,
+    chatID: '590a0491d92a6142b6c45144:590a053adb6a6642db38f58f',
+    __v: 0,
+    messages: [ 
+      590a0606db6a6642db38f591,
+      590a060edb6a6642db38f592
+    ],
+    users: [
+      590a053adb6a6642db38f58f,
+      590a0491d92a6142b6c45144 
+    ]
+  },
+  {
+    _id: 590a0a364fe03e438faff4ee,
+    chatID: '590a053adb6a6642db38f58f:590a09d74fe03e438faff4ed',
+    __v: 0,
+    messages: [
+      590a0a704fe03e438faff4ef
+    ],
+    users: [
+      590a09d74fe03e438faff4ed,
+      590a053adb6a6642db38f58f 
+    ] 
+  } 
+]
+```
+---
