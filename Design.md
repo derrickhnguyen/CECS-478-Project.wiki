@@ -40,11 +40,9 @@ With this method, there must be **two** API requests:
 * @param   {Function} next
 */
 exports.requestSaltAndChallenge = (req, res, next) => {
-  // Grab data from body.
-  const { email } = req.body
 
   // Search for user in database
-  User.findOne({ email: email }, (err, user) => {
+  User.findOne({ email: req.body.email}, (err, user) => {
     if (err) {
       return next(err)
     }
@@ -53,9 +51,6 @@ exports.requestSaltAndChallenge = (req, res, next) => {
       return res.status(422).send({ error: 'Could not find user' })
     }
 
-    // Return a status 201, and send an object with
-    // 1) the user's salt
-    // 2) a challenge
     res.status(200).send({
       salt: user.salt,
       challenge: RandomString.generate()
@@ -76,11 +71,9 @@ exports.requestSaltAndChallenge = (req, res, next) => {
 * @param   {Function} next
 */
 exports.validateTag = (req, res, next) => {
-  //Grab data from body
-  const { email, challenge, tag } = req.body
 
   // Search for user in database
-  User.findOne({ email: email }, (err, user) => {
+  User.findOne({ email: req.body.email }, (err, user) => {
     if (err) {
       return next(err)
     }
@@ -89,14 +82,11 @@ exports.validateTag = (req, res, next) => {
       return res.status(422).send({ error: 'Could not find user' })
     }
 
-    // Grab user's password from the database.
-    const password = user.password
-
     // Generate a new tag with the challenge and user passsword
-    const newTag = CryptoJS.HmacSHA256(challenge, password).toString()
+    const newTag = CryptoJS.HmacSHA256(req.body.challenge, user.password).toString()
 
     // Return the response if the generate tag matches user's tag
-    if (newTag === tag) {
+    if (newTag === req.body.tag) {
       res.status(200).send({
         token: tokenForUser(user),
         firstname: user.firstname,
@@ -107,6 +97,7 @@ exports.validateTag = (req, res, next) => {
       res.status(422).send({ error: 'Tags do not match' })
     }
   })
+
 }
 ```
 
@@ -159,7 +150,8 @@ const jwtOptions = {
 
 // Create JWT strategy.
 const jwtLogin = new JwtStrategy(jwtOptions, (payload, done) => {
-  // See if the user ID in the payload exists in our database
+  
+// See if the user ID in the payload exists in our database
   // If it does, call 'done' with that user object
   // otherwise, call done without a user object.
   User.findById(payload.sub, (err, user) => {
@@ -171,6 +163,7 @@ const jwtLogin = new JwtStrategy(jwtOptions, (payload, done) => {
       done(null, false)
     }
   })
+
 })
 
 // Tell passport to use this strategy.
@@ -194,6 +187,7 @@ We used **crypto-js** to encrypt messages and generate tags, and we used **react
 * @return  {JSON}
 */
 exports.encryptor = (message, publicKey) => {
+
   // Generates random 32 and 16 byte keys for AES and IV, respectively.
   const AESKey = randomBytes(32).toString('hex')
   const IV = randomBytes(16).toString('hex')
@@ -226,6 +220,7 @@ exports.encryptor = (message, publicKey) => {
   }
 
   return JSON.stringify(returnObj)
+
 }
 ```  
 
@@ -239,6 +234,7 @@ exports.encryptor = (message, publicKey) => {
 * @param {String} privateKeyPath
 */
 exports.decryptor = (encryptJSONObj, privateKey) => {
+
   // Parse out information from object.
   const encryptObj = JSON.parse(encryptJSONObj)
   const AESObjString = encryptObj.aesObjString
@@ -272,5 +268,6 @@ exports.decryptor = (encryptJSONObj, privateKey) => {
   } else {
     return null
   }
+
 }
 ```
