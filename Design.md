@@ -56,6 +56,7 @@ exports.requestSaltAndChallenge = (req, res, next) => {
       challenge: RandomString.generate()
     })
   })
+
 }
 ```  
 
